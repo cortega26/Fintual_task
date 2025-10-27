@@ -1,0 +1,12 @@
+[
+    {"symbol": "META", "last_price": 318.45},
+    {"symbol": "AAPL", "last_price": 182.17},
+    {"symbol": "MSFT", "last_price": 404.88},
+    {"symbol": "GOOGL", "last_price": 142.91},
+    {"symbol": "AMZN", "last_price": 131.27},
+    {"symbol": "NFLX", "last_price": 395.63},
+    {"symbol": "TSLA", "last_price": 242.11},
+    {"symbol": "NVDA", "last_price": 475.56},
+    {"symbol": "INTC", "last_price": 38.44},
+    {"symbol": "ADBE", "last_price": 521.79}
+]
