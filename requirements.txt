@@ -1,2 +1,2 @@
 # Tested with Python 3.14.0
-pytest==8.4.2
+pytest==9.0.3
